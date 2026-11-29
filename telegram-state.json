@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "digest": "19a0a0d1d75628ea6525f38c65e6b0aecadb7c55fb0a560bc8fb7f1f23c707b4",
+  "digest": "e942bd367af96ba2729280686b1b5c8b0bfca4e30cb26e58ef8229b031d1d475",
   "jobs": [
     "https://didtheyghost.me/job/014744f2-5524-4926-a513-9c14a8d90c1d",
     "https://didtheyghost.me/job/01cc0e52-ad73-4254-8d6c-f988fb3c62a4",
@@ -138,6 +138,7 @@
     "https://didtheyghost.me/job/4673cfe6-f540-4e45-a88d-fe8b522e1ae2",
     "https://didtheyghost.me/job/47572ced-f401-4aa7-a6a6-b2f418126fd8",
     "https://didtheyghost.me/job/47781cb1-ca6d-4b05-a142-1b2cd19a1eae",
+    "https://didtheyghost.me/job/4785dba7-ef45-4b0c-a20e-02c7791aa44e",
     "https://didtheyghost.me/job/482ae9d6-5864-468a-96c7-7e109a9c9d09",
     "https://didtheyghost.me/job/491551ae-2657-4328-a154-7eace8eb9c60",
     "https://didtheyghost.me/job/4923081c-e60a-4c71-9fe1-8015b69f3484",
@@ -438,6 +439,7 @@
     "https://didtheyghost.me/job/d7b62581-c12f-4701-996f-6a7bd69a1645",
     "https://didtheyghost.me/job/d8c14dd7-7f7b-4780-9cef-46249273ff6b",
     "https://didtheyghost.me/job/d8f4499a-c1b6-4e94-8ad9-88c7df875131",
+    "https://didtheyghost.me/job/d9ba3423-26e7-4c60-9acf-3cef16a87b79",
     "https://didtheyghost.me/job/da53c858-a645-4888-9b8c-cdd258e6f630",
     "https://didtheyghost.me/job/db241379-07a2-4bcf-a776-5d6c19923ed4",
     "https://didtheyghost.me/job/db4f8936-cd67-4579-8485-410d336f976b",
@@ -530,8 +532,10 @@
     "https://didtheyghost.me/job/fdef63c1-29fa-4fe1-9aaa-92de9fa5c2db",
     "https://didtheyghost.me/job/fe8279f1-0b1a-4922-ae36-94a04546cf5f"
   ],
-  "revision": "f90e1060141f0eedfff7928478bc2f0ebd799c0c",
+  "revision": "dddd5cc4382dbe5ec0025f45c39ea8fcd970988b",
   "titles": {
+    "https://didtheyghost.me/job/d9ba3423-26e7-4c60-9acf-3cef16a87b79": "Campus Systems Engineer (Intern) — Jump Trading",
+    "https://didtheyghost.me/job/4785dba7-ef45-4b0c-a20e-02c7791aa44e": "Campus AI/ML Researcher (Intern) — Jump Trading",
     "https://didtheyghost.me/job/9824d3b2-612f-41c7-a53d-c9e9758c1304": "Software Engineer Intern — Chubb",
     "https://didtheyghost.me/job/40a30504-3c67-4635-bfd7-56cb5a25fbb8": "SWE / Infra Internship — Acheron Trading",
     "https://didtheyghost.me/job/3b748ce0-c3b8-44b0-af7a-b72133ee881b": "AI Research Intern — Torchcast AI",
