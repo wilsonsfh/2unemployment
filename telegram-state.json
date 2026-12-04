@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "digest": "a21581e23399a0062aaf12817f7501559616c11d7563de0bb7b930f2eb58b361",
+  "digest": "96b669c1f0c8ac3664a149c96cdae8bcc9f4677579f16d399f24136520e28009",
   "jobs": [
     "https://didtheyghost.me/job/014744f2-5524-4926-a513-9c14a8d90c1d",
     "https://didtheyghost.me/job/01cc0e52-ad73-4254-8d6c-f988fb3c62a4",
@@ -236,7 +236,6 @@
     "https://didtheyghost.me/job/7a279e54-20cd-47e6-baf2-e0bf7396107f",
     "https://didtheyghost.me/job/7a4cf669-24bb-401c-88d8-05b19a4e51d1",
     "https://didtheyghost.me/job/7a97d525-5bae-49dd-86e3-d1c1eed0b73d",
-    "https://didtheyghost.me/job/7af5be55-8405-4858-8eed-9c0cf7764367",
     "https://didtheyghost.me/job/7b033e8b-88a3-420b-990a-95d1e626bec2",
     "https://didtheyghost.me/job/7b0638d7-ff56-42a3-ae9c-f41897070411",
     "https://didtheyghost.me/job/7c22d238-f9dd-420b-8438-58a05c4c7bd2",
@@ -530,10 +529,12 @@
     "https://didtheyghost.me/job/fd1702a7-0658-4187-af28-1b39e1d7ef3a",
     "https://didtheyghost.me/job/fd440a81-788c-4b9f-a7f7-8246d04b6279",
     "https://didtheyghost.me/job/fdef63c1-29fa-4fe1-9aaa-92de9fa5c2db",
+    "https://didtheyghost.me/job/fe03b4a9-ce03-4187-a060-a9d9a2cd1824",
     "https://didtheyghost.me/job/fe8279f1-0b1a-4922-ae36-94a04546cf5f"
   ],
-  "revision": "5aea771b2d638807c9fc11a8a7ec0249e599062a",
+  "revision": "62bbb3601ad060fecfca8b2eaebfc50a99c3f606",
   "titles": {
+    "https://didtheyghost.me/job/fe03b4a9-ce03-4187-a060-a9d9a2cd1824": "Intern (ML) — Akro AI",
     "https://didtheyghost.me/job/03a081b7-e0ef-4deb-b6da-061af6cdc372": "AI Research Intern — Dymon Asia Capital",
     "https://didtheyghost.me/job/87f925d7-280a-41c5-bf8c-10840e0015ea": "Quantitative Engineering & Data Internship — Systematic Futures — Dymon Asia Capital",
     "https://didtheyghost.me/job/5dac66b9-5c4f-4436-88e5-700ddec0f7d7": "Product Engineer Intern - Backend Focused (Jan 2027) — Sea",
@@ -747,7 +748,6 @@
     "https://didtheyghost.me/job/9d6e4e79-d71f-41b6-90ba-cd8e33b3da92": "Intern, Multimedia — Rakuten Viki",
     "https://didtheyghost.me/job/9570d18d-23ca-4934-827f-bc6d6618f882": "AI Engineer Intern - Summer 2026 — Magellan Technology Research Institute (MTRI)",
     "https://didtheyghost.me/job/38e1ba15-377e-4e44-a709-8c2c856e4a83": "AI Engineering Intern — Augmentus",
-    "https://didtheyghost.me/job/7af5be55-8405-4858-8eed-9c0cf7764367": "AI Engineer Intern — Akro AI",
     "https://didtheyghost.me/job/6d4017b6-8929-40cf-af96-9ac8afa35f6e": "Backend Engineer Intern 2026 — Sea",
     "https://didtheyghost.me/job/f35410a5-8833-49a6-8e84-e54524b5c864": "Generative AI Engineering Intern — Acronis",
     "https://didtheyghost.me/job/c5a32d2d-67c5-4e87-8d0b-e6b603ba8b0f": "Solutions Engineer Intern (Summer 2026) — Cloudflare",
