@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "digest": "b8a68b10f0a14db15dcc454b1dffd0a45484af83b92dadc24a93da986c8d67a4",
+  "digest": "73f846a4dc12d44b7ea2d0939d66d458122b6cd036e9fbc413d0b738f9026ff7",
   "jobs": [
     "https://didtheyghost.me/job/014744f2-5524-4926-a513-9c14a8d90c1d",
     "https://didtheyghost.me/job/01cc0e52-ad73-4254-8d6c-f988fb3c62a4",
@@ -338,6 +338,7 @@
     "https://didtheyghost.me/job/a378f647-79e3-4b37-86ef-5ca6f6b77569",
     "https://didtheyghost.me/job/a3b65caa-cfeb-491c-91b3-214f8588052d",
     "https://didtheyghost.me/job/a53d0284-6a13-4ab1-bc15-035859f999bc",
+    "https://didtheyghost.me/job/a5aebd7f-133a-40eb-969a-1960ba556254",
     "https://didtheyghost.me/job/a5af0851-a8e2-4297-900a-c26b5829e28f",
     "https://didtheyghost.me/job/a62fce2a-e959-4d97-bc09-65fbb5a548fa",
     "https://didtheyghost.me/job/a63bef69-0e83-4893-887c-70c942225b71",
@@ -535,8 +536,9 @@
     "https://didtheyghost.me/job/fe03b4a9-ce03-4187-a060-a9d9a2cd1824",
     "https://didtheyghost.me/job/fe8279f1-0b1a-4922-ae36-94a04546cf5f"
   ],
-  "revision": "8ff494e90d3d73a0fe72539bd657713dc7ec1456",
+  "revision": "765bd72ecd7f575436622a5090eaad18e13c4c28",
   "titles": {
+    "https://didtheyghost.me/job/a5aebd7f-133a-40eb-969a-1960ba556254": "2027 Trading and Research Summer Internship — Capula Investment Management LLP",
     "https://didtheyghost.me/job/f179b4d3-7169-4a2c-a49b-56c563bbfe7d": "2027 Apple Internship - Information Systems and Technology (Security) — Apple",
     "https://didtheyghost.me/job/d3fd6278-01e1-4353-bd22-c3beefb2ffde": "Applied AI Engineer Intern (3-6 months) — ANEXT Bank",
     "https://didtheyghost.me/job/f938e570-bcbd-457b-bd98-432cd4afe48b": "Resilient AI Engineering Intern [IDA:00055] — AUMOVIO",
