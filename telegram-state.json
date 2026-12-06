@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "digest": "73f846a4dc12d44b7ea2d0939d66d458122b6cd036e9fbc413d0b738f9026ff7",
+  "digest": "aa611c0da94d5dcf8bcb066a1ff07f76082b1de965bba4eb6caf7a164c1816dd",
   "jobs": [
     "https://didtheyghost.me/job/014744f2-5524-4926-a513-9c14a8d90c1d",
     "https://didtheyghost.me/job/01cc0e52-ad73-4254-8d6c-f988fb3c62a4",
@@ -395,6 +395,7 @@
     "https://didtheyghost.me/job/c1c62631-8fef-4f79-a4e9-70261f5b6417",
     "https://didtheyghost.me/job/c395c204-1632-4e00-b356-bfbd09c4e32d",
     "https://didtheyghost.me/job/c3d5b4bf-8f34-4b16-9d9d-99991d3da8c8",
+    "https://didtheyghost.me/job/c44b6694-5260-4aba-abc0-1681082e52b0",
     "https://didtheyghost.me/job/c471052e-6557-482f-8f3a-fccb77eee952",
     "https://didtheyghost.me/job/c5a32d2d-67c5-4e87-8d0b-e6b603ba8b0f",
     "https://didtheyghost.me/job/c5f30641-85ee-47a1-b03b-ff28fae2c20b",
@@ -411,7 +412,6 @@
     "https://didtheyghost.me/job/cb32ff61-45f4-4a5d-a6ef-39af93f085b4",
     "https://didtheyghost.me/job/cc0bb8e7-8428-4dee-a3a3-dbf66bbfea09",
     "https://didtheyghost.me/job/ccb29e37-6d3d-41fe-93a8-b993ba160069",
-    "https://didtheyghost.me/job/ce214061-bf22-488b-955b-8189acfc6493",
     "https://didtheyghost.me/job/ce4af75c-d3a7-4514-b3f1-105af0e5dba3",
     "https://didtheyghost.me/job/ce6d2b93-9915-4416-8e2e-37e55df505c3",
     "https://didtheyghost.me/job/cebc548f-a02a-43d2-bc8c-15888a65cc1c",
@@ -536,8 +536,9 @@
     "https://didtheyghost.me/job/fe03b4a9-ce03-4187-a060-a9d9a2cd1824",
     "https://didtheyghost.me/job/fe8279f1-0b1a-4922-ae36-94a04546cf5f"
   ],
-  "revision": "765bd72ecd7f575436622a5090eaad18e13c4c28",
+  "revision": "a3dfc2d2b22618d42cfa494c02824dbbe04f0d90",
   "titles": {
+    "https://didtheyghost.me/job/c44b6694-5260-4aba-abc0-1681082e52b0": "Founding AI & Full-stack Engineer (Internship or Full-time) — Makeable",
     "https://didtheyghost.me/job/a5aebd7f-133a-40eb-969a-1960ba556254": "2027 Trading and Research Summer Internship — Capula Investment Management LLP",
     "https://didtheyghost.me/job/f179b4d3-7169-4a2c-a49b-56c563bbfe7d": "2027 Apple Internship - Information Systems and Technology (Security) — Apple",
     "https://didtheyghost.me/job/d3fd6278-01e1-4353-bd22-c3beefb2ffde": "Applied AI Engineer Intern (3-6 months) — ANEXT Bank",
@@ -872,7 +873,6 @@
     "https://didtheyghost.me/job/388f52f0-f6f4-454e-adf0-e9cd47678832": "Developer Intern - SINGAPORE — CoreTRM",
     "https://didtheyghost.me/job/8221e9e2-3c31-4e0f-aae7-444fab8f9612": "Backend Engineering Intern - OCaml — Ahrefs",
     "https://didtheyghost.me/job/4ff11037-2535-4c22-878e-91787b3ebcc1": "Systems Engineering Intern Summer 2026 — Visa",
-    "https://didtheyghost.me/job/ce214061-bf22-488b-955b-8189acfc6493": "AI Web Application Developer Intern [IDA: 00011] — AUMOVIO",
     "https://didtheyghost.me/job/8a73c35c-4ea5-415f-8d8b-10b159a6de10": "Software Engineer Intern — WhiteCoat",
     "https://didtheyghost.me/job/3fdb766d-9567-438e-b211-f6ca958812be": "Software Engineering Intern — HubbedIn",
     "https://didtheyghost.me/job/babd51a7-e455-44a1-b759-036d21d3a51a": "Software Engineer Intern — Yuusoft",
