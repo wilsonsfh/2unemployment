@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "digest": "aa611c0da94d5dcf8bcb066a1ff07f76082b1de965bba4eb6caf7a164c1816dd",
+  "digest": "e7b44e41dacd24d79fca496a2495cdae54f22cc922d7e4bfb0261310e1da6dc1",
   "jobs": [
     "https://didtheyghost.me/job/014744f2-5524-4926-a513-9c14a8d90c1d",
     "https://didtheyghost.me/job/01cc0e52-ad73-4254-8d6c-f988fb3c62a4",
@@ -24,7 +24,6 @@
     "https://didtheyghost.me/job/0b67460c-1117-4b91-937b-6529eb1a8d76",
     "https://didtheyghost.me/job/0b7dfbaf-a3ca-41ea-82b7-d6bdb17972fa",
     "https://didtheyghost.me/job/0b8e4ded-101f-44da-94f5-9dc3dfd5b846",
-    "https://didtheyghost.me/job/0c284bde-8c00-4c00-93d0-7ab8cc3b37f6",
     "https://didtheyghost.me/job/0cce8577-d6aa-43bc-9f1d-74f0756c6824",
     "https://didtheyghost.me/job/0d408bd1-2171-40aa-81dc-4c67396354e6",
     "https://didtheyghost.me/job/0ed8d501-6308-4733-84a0-b3d6af106cfa",
@@ -329,6 +328,7 @@
     "https://didtheyghost.me/job/9f6ccf43-81b9-4b2a-8d1d-c31ea3964bda",
     "https://didtheyghost.me/job/a008121e-a7c5-4d6b-82e8-f1eb137ac111",
     "https://didtheyghost.me/job/a0168930-8d7a-411a-b8e2-127acaac8dcc",
+    "https://didtheyghost.me/job/a0533728-abb2-4202-b5ca-4fa4e50f5b1c",
     "https://didtheyghost.me/job/a0cbfd69-7c28-49fe-9ae9-f6892d1474fb",
     "https://didtheyghost.me/job/a127c911-f6e1-494e-90f9-b9a51788fe1f",
     "https://didtheyghost.me/job/a1b8c46f-2956-4330-855e-3f67b503c20d",
@@ -536,8 +536,9 @@
     "https://didtheyghost.me/job/fe03b4a9-ce03-4187-a060-a9d9a2cd1824",
     "https://didtheyghost.me/job/fe8279f1-0b1a-4922-ae36-94a04546cf5f"
   ],
-  "revision": "a3dfc2d2b22618d42cfa494c02824dbbe04f0d90",
+  "revision": "a801210946adc422a791a9de3641dd19451bde6e",
   "titles": {
+    "https://didtheyghost.me/job/a0533728-abb2-4202-b5ca-4fa4e50f5b1c": "Full Stack Software Engineering Intern — Amperesand",
     "https://didtheyghost.me/job/c44b6694-5260-4aba-abc0-1681082e52b0": "Founding AI & Full-stack Engineer (Internship or Full-time) — Makeable",
     "https://didtheyghost.me/job/a5aebd7f-133a-40eb-969a-1960ba556254": "2027 Trading and Research Summer Internship — Capula Investment Management LLP",
     "https://didtheyghost.me/job/f179b4d3-7169-4a2c-a49b-56c563bbfe7d": "2027 Apple Internship - Information Systems and Technology (Security) — Apple",
@@ -784,7 +785,6 @@
     "https://didtheyghost.me/job/681f962a-bae4-47d3-b020-5d104437a9a5": "Summer Internship 2026 – Integration Services Engineer 100% (f/m/d) — Julius Baer",
     "https://didtheyghost.me/job/89050cdb-2ffb-42c1-82f9-90be1d47a4fa": "Intern, Backend Software Engineer — Klook",
     "https://didtheyghost.me/job/4c9a66e3-b705-4c7d-a9dd-01979a1520ed": "Machine Learning Intern — Acronis",
-    "https://didtheyghost.me/job/0c284bde-8c00-4c00-93d0-7ab8cc3b37f6": "Intern, Software — Amperesand",
     "https://didtheyghost.me/job/a9189c22-45a7-4ca5-830e-5f9a4be59cdf": "Herring Global — Technology AI Intern \\",
     "https://didtheyghost.me/job/8e72cde7-fbf9-499b-92a4-89e85d991303": "Machine Learning Intern — Unravel Carbon",
     "https://didtheyghost.me/job/5f9923e5-df57-4f00-806c-a94de93db709": "AI Software Engineer Intern (Full-Stack) — Indexync",
