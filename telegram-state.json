@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "digest": "e7b44e41dacd24d79fca496a2495cdae54f22cc922d7e4bfb0261310e1da6dc1",
+  "digest": "0315011553906481976bd084cfd6c88278d3ba75496e5f9ef2f9c716be6b4938",
   "jobs": [
     "https://didtheyghost.me/job/014744f2-5524-4926-a513-9c14a8d90c1d",
     "https://didtheyghost.me/job/01cc0e52-ad73-4254-8d6c-f988fb3c62a4",
@@ -231,7 +231,6 @@
     "https://didtheyghost.me/job/774b174b-4b64-47a1-8730-6a258e8cc95e",
     "https://didtheyghost.me/job/77b6b5b8-1cfe-453d-b47b-f3edcbe7dc1f",
     "https://didtheyghost.me/job/794f347c-a2f9-4aa9-b33d-5a811cff850c",
-    "https://didtheyghost.me/job/79e5952e-b034-4f7a-8c80-5405567c8cc3",
     "https://didtheyghost.me/job/7a279e54-20cd-47e6-baf2-e0bf7396107f",
     "https://didtheyghost.me/job/7a4cf669-24bb-401c-88d8-05b19a4e51d1",
     "https://didtheyghost.me/job/7a97d525-5bae-49dd-86e3-d1c1eed0b73d",
@@ -536,7 +535,7 @@
     "https://didtheyghost.me/job/fe03b4a9-ce03-4187-a060-a9d9a2cd1824",
     "https://didtheyghost.me/job/fe8279f1-0b1a-4922-ae36-94a04546cf5f"
   ],
-  "revision": "a801210946adc422a791a9de3641dd19451bde6e",
+  "revision": "37c8ea85daf0113794628cd84dd36670168fa545",
   "titles": {
     "https://didtheyghost.me/job/a0533728-abb2-4202-b5ca-4fa4e50f5b1c": "Full Stack Software Engineering Intern — Amperesand",
     "https://didtheyghost.me/job/c44b6694-5260-4aba-abc0-1681082e52b0": "Founding AI & Full-stack Engineer (Internship or Full-time) — Makeable",
@@ -711,7 +710,6 @@
     "https://didtheyghost.me/job/1a12f177-706d-430b-b9a7-b95545823b14": "Software Engineer Intern — OrcaSlicer",
     "https://didtheyghost.me/job/b5b51eec-8c59-49bd-a7bb-88c9caceb6d5": "Algorithm Engineer Intern - Monee Credit (Aug to Dec 2026) — Monee",
     "https://didtheyghost.me/job/9608b493-3570-48aa-8fc5-6ffc384dca7a": "Software Engineer Intern (AI) — Thales",
-    "https://didtheyghost.me/job/79e5952e-b034-4f7a-8c80-5405567c8cc3": "Research Science: Internship opportunities — Microsoft",
     "https://didtheyghost.me/job/2c650e2e-8f1c-4e36-8c37-eb4edd67c435": "AI Research Intern, Singapore — Jain Global",
     "https://didtheyghost.me/job/8e924b2a-1fc6-4306-a18c-7ca1c19a5c63": "Technical Support Engineer Intern (July to December 2026) — Cloudflare",
     "https://didtheyghost.me/job/e0b476f1-9934-4d99-8700-c6c214d19722": "Automation Compliance Engineer Intern, IT Compliance (Summer 2026) — Shopee",
