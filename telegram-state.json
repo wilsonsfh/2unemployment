@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "digest": "0315011553906481976bd084cfd6c88278d3ba75496e5f9ef2f9c716be6b4938",
+  "digest": "43f7cd3118445ac6b447829ae48573491bab1a9223ea686ad12391250ab5156c",
   "jobs": [
     "https://didtheyghost.me/job/014744f2-5524-4926-a513-9c14a8d90c1d",
     "https://didtheyghost.me/job/01cc0e52-ad73-4254-8d6c-f988fb3c62a4",
@@ -152,6 +152,7 @@
     "https://didtheyghost.me/job/4f180375-54ef-46af-be93-fee75558d3fa",
     "https://didtheyghost.me/job/4f8eb8ce-a686-4de6-92b2-18deb72ebf1a",
     "https://didtheyghost.me/job/4ff11037-2535-4c22-878e-91787b3ebcc1",
+    "https://didtheyghost.me/job/500be92d-6a1d-406b-9557-9a4423741b42",
     "https://didtheyghost.me/job/514607e5-f89d-4f55-91ad-5d56e0486fef",
     "https://didtheyghost.me/job/520e3d5f-c16d-497e-873b-49aa55c00d32",
     "https://didtheyghost.me/job/52e5e09f-846c-48b9-88dd-bd260171393c",
@@ -241,6 +242,7 @@
     "https://didtheyghost.me/job/7c56fd8f-8783-48fd-9905-d1fe89dee1dd",
     "https://didtheyghost.me/job/7cba1fc7-aa4a-4ce4-8d40-298637f55966",
     "https://didtheyghost.me/job/7cd33773-b09b-4d55-86f5-bf630561d879",
+    "https://didtheyghost.me/job/7d6481bf-f63c-40c2-b873-1ec5c6a0e871",
     "https://didtheyghost.me/job/7dc9dfe9-dde1-4ba5-8f6d-09e2fb21d1ce",
     "https://didtheyghost.me/job/7f08ab92-de85-4e69-9a20-91bcafed8198",
     "https://didtheyghost.me/job/7f1b9f93-668b-4b2f-81af-859cc79871e0",
@@ -535,8 +537,10 @@
     "https://didtheyghost.me/job/fe03b4a9-ce03-4187-a060-a9d9a2cd1824",
     "https://didtheyghost.me/job/fe8279f1-0b1a-4922-ae36-94a04546cf5f"
   ],
-  "revision": "37c8ea85daf0113794628cd84dd36670168fa545",
+  "revision": "85ebb40c2cd6aa4d953ca511d0fc27ec55cd265e",
   "titles": {
+    "https://didtheyghost.me/job/500be92d-6a1d-406b-9557-9a4423741b42": "Intern - AI, Automation & Revenue Operations — Denodo",
+    "https://didtheyghost.me/job/7d6481bf-f63c-40c2-b873-1ec5c6a0e871": "Applied AI Engineer Intern SG — Plaud",
     "https://didtheyghost.me/job/a0533728-abb2-4202-b5ca-4fa4e50f5b1c": "Full Stack Software Engineering Intern — Amperesand",
     "https://didtheyghost.me/job/c44b6694-5260-4aba-abc0-1681082e52b0": "Founding AI & Full-stack Engineer (Internship or Full-time) — Makeable",
     "https://didtheyghost.me/job/a5aebd7f-133a-40eb-969a-1960ba556254": "2027 Trading and Research Summer Internship — Capula Investment Management LLP",
