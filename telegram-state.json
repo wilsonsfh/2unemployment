@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "digest": "43f7cd3118445ac6b447829ae48573491bab1a9223ea686ad12391250ab5156c",
+  "digest": "3f0914046472724dac24e36010bfff63cf2e6e0974b238fc263cda7b71650a65",
   "jobs": [
     "https://didtheyghost.me/job/014744f2-5524-4926-a513-9c14a8d90c1d",
     "https://didtheyghost.me/job/01cc0e52-ad73-4254-8d6c-f988fb3c62a4",
@@ -147,6 +147,7 @@
     "https://didtheyghost.me/job/4cb0e120-a3a8-4c2d-b646-74e56d0698bb",
     "https://didtheyghost.me/job/4d21e6a5-687c-4e40-a532-455245db30b9",
     "https://didtheyghost.me/job/4dbf8684-a76c-4645-930a-7d20f5210ce5",
+    "https://didtheyghost.me/job/4e607f9b-2194-4a7a-8321-5ea00401918f",
     "https://didtheyghost.me/job/4e668195-1f3f-43ac-bc25-44d69b6d26c7",
     "https://didtheyghost.me/job/4e9362cd-cb0e-49d5-a114-b070a48a4fe8",
     "https://didtheyghost.me/job/4f180375-54ef-46af-be93-fee75558d3fa",
@@ -256,6 +257,7 @@
     "https://didtheyghost.me/job/8113d923-3796-4a7e-95be-4c1a26eec974",
     "https://didtheyghost.me/job/8221e9e2-3c31-4e0f-aae7-444fab8f9612",
     "https://didtheyghost.me/job/825f69c9-bbb0-4356-8c95-90d2bc7fe876",
+    "https://didtheyghost.me/job/82aff11d-e337-4f1d-acd3-49e29ce6635a",
     "https://didtheyghost.me/job/84ea3cb7-1f80-4774-a68c-7b645b2e7a8b",
     "https://didtheyghost.me/job/8646ba70-d7ef-4d1d-96ab-5cffdf72d6bb",
     "https://didtheyghost.me/job/8675bd86-3230-4518-805d-3fbf64814718",
@@ -537,8 +539,10 @@
     "https://didtheyghost.me/job/fe03b4a9-ce03-4187-a060-a9d9a2cd1824",
     "https://didtheyghost.me/job/fe8279f1-0b1a-4922-ae36-94a04546cf5f"
   ],
-  "revision": "85ebb40c2cd6aa4d953ca511d0fc27ec55cd265e",
+  "revision": "9994ce2b0390d40c4d8d5d262c8479616e12d24b",
   "titles": {
+    "https://didtheyghost.me/job/4e607f9b-2194-4a7a-8321-5ea00401918f": "Frontend Engineer Intern, Web FE Platform (Spring 2027) — Shopee",
+    "https://didtheyghost.me/job/82aff11d-e337-4f1d-acd3-49e29ce6635a": "Part-Time Quantitative Developer Intern (Off-Cycle / Non-Credit) — Morgan Fund",
     "https://didtheyghost.me/job/500be92d-6a1d-406b-9557-9a4423741b42": "Intern - AI, Automation & Revenue Operations — Denodo",
     "https://didtheyghost.me/job/7d6481bf-f63c-40c2-b873-1ec5c6a0e871": "Applied AI Engineer Intern SG — Plaud",
     "https://didtheyghost.me/job/a0533728-abb2-4202-b5ca-4fa4e50f5b1c": "Full Stack Software Engineering Intern — Amperesand",
