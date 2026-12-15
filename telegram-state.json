@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "digest": "3f0914046472724dac24e36010bfff63cf2e6e0974b238fc263cda7b71650a65",
+  "digest": "634b5162250ca9eb0e971f2192b7980f971118b1d535f19aeb9c47e43695ab01",
   "jobs": [
     "https://didtheyghost.me/job/014744f2-5524-4926-a513-9c14a8d90c1d",
     "https://didtheyghost.me/job/01cc0e52-ad73-4254-8d6c-f988fb3c62a4",
@@ -66,6 +66,7 @@
     "https://didtheyghost.me/job/1ff98947-c02b-44e2-86d0-a7b668b61f78",
     "https://didtheyghost.me/job/20fa6252-e6bf-46a1-989d-52e704bb4739",
     "https://didtheyghost.me/job/215fee37-43a7-44eb-9cb9-3841a281ee48",
+    "https://didtheyghost.me/job/2170044c-1f42-411c-8e48-0b09e8cbc0c1",
     "https://didtheyghost.me/job/2181926e-0128-4e09-92ae-57855f71d588",
     "https://didtheyghost.me/job/2295f35d-8cdd-4af8-bc95-02c4fbbd5dfe",
     "https://didtheyghost.me/job/22c733f4-ba98-47d3-8d4c-8417f3613446",
@@ -165,6 +166,7 @@
     "https://didtheyghost.me/job/54525c2d-abbd-4ebc-a17f-1c2343adfc31",
     "https://didtheyghost.me/job/5489a22e-fa06-4ff4-8b2e-572b37472978",
     "https://didtheyghost.me/job/56615206-b7a7-4c9c-b22d-69411cad5958",
+    "https://didtheyghost.me/job/56eee39e-f58b-471a-b7b1-3b3c4265ea2c",
     "https://didtheyghost.me/job/57b7a59a-3ec6-48d1-ad81-7b09c09c630a",
     "https://didtheyghost.me/job/57de0f90-c164-488d-a2ad-81814086ac4d",
     "https://didtheyghost.me/job/58d6804e-e797-4050-a5bc-e5854af90312",
@@ -539,8 +541,10 @@
     "https://didtheyghost.me/job/fe03b4a9-ce03-4187-a060-a9d9a2cd1824",
     "https://didtheyghost.me/job/fe8279f1-0b1a-4922-ae36-94a04546cf5f"
   ],
-  "revision": "9994ce2b0390d40c4d8d5d262c8479616e12d24b",
+  "revision": "91ded25fe6c03952c5b277faf59650eb1475d083",
   "titles": {
+    "https://didtheyghost.me/job/2170044c-1f42-411c-8e48-0b09e8cbc0c1": "AI Product Development Intern (Mini Apps) — Moonshot Play",
+    "https://didtheyghost.me/job/56eee39e-f58b-471a-b7b1-3b3c4265ea2c": "Backend Engineer Intern, Agent Harness (Spring 2027) — Shopee",
     "https://didtheyghost.me/job/4e607f9b-2194-4a7a-8321-5ea00401918f": "Frontend Engineer Intern, Web FE Platform (Spring 2027) — Shopee",
     "https://didtheyghost.me/job/82aff11d-e337-4f1d-acd3-49e29ce6635a": "Part-Time Quantitative Developer Intern (Off-Cycle / Non-Credit) — Morgan Fund",
     "https://didtheyghost.me/job/500be92d-6a1d-406b-9557-9a4423741b42": "Intern - AI, Automation & Revenue Operations — Denodo",
