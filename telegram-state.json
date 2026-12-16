@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "digest": "92dea0a332ec49422270e72cf08419391dcb6662abc199a8fe63c821096cc6cd",
+  "digest": "b3d72e2e6f6d2ede45a7718c6a24d1ea84297239307ad730ab8b2a3495086eb5",
   "jobs": [
     "https://didtheyghost.me/job/014744f2-5524-4926-a513-9c14a8d90c1d",
     "https://didtheyghost.me/job/01cc0e52-ad73-4254-8d6c-f988fb3c62a4",
@@ -230,6 +230,7 @@
     "https://didtheyghost.me/job/745bb371-fb34-43d1-b390-1b19b858343c",
     "https://didtheyghost.me/job/74d3738d-0431-4553-b855-c0ebfda95189",
     "https://didtheyghost.me/job/74e1de45-d199-4a97-b3a2-7855621e6928",
+    "https://didtheyghost.me/job/759ebc87-fde1-4f8c-81f5-9c512c01e969",
     "https://didtheyghost.me/job/762aed43-86b6-460f-9d91-320dfb509ddf",
     "https://didtheyghost.me/job/76787653-85ee-40f6-bb1c-4d4bd204e855",
     "https://didtheyghost.me/job/774b174b-4b64-47a1-8730-6a258e8cc95e",
@@ -256,6 +257,7 @@
     "https://didtheyghost.me/job/802ce6a1-803d-49cc-8eca-5b6740802179",
     "https://didtheyghost.me/job/804005e7-9d52-4aac-9170-9c0565ee3e42",
     "https://didtheyghost.me/job/80ae44ac-9d40-45f7-becd-3050e228f112",
+    "https://didtheyghost.me/job/80b6bf97-e929-4270-b931-4773e6e1c968",
     "https://didtheyghost.me/job/8113d923-3796-4a7e-95be-4c1a26eec974",
     "https://didtheyghost.me/job/8221e9e2-3c31-4e0f-aae7-444fab8f9612",
     "https://didtheyghost.me/job/825f69c9-bbb0-4356-8c95-90d2bc7fe876",
@@ -380,7 +382,6 @@
     "https://didtheyghost.me/job/b67848f4-ac96-46dc-acab-0f11c1e52d80",
     "https://didtheyghost.me/job/b69b03c3-3b60-43db-a37f-44958d62ff6f",
     "https://didtheyghost.me/job/b7191cfc-90af-4aaa-a0aa-4bd31b6a0d18",
-    "https://didtheyghost.me/job/b78cb734-a614-4572-8bef-be6b8f33860a",
     "https://didtheyghost.me/job/b7dacd09-df93-4c2d-a139-f8ae9a128c79",
     "https://didtheyghost.me/job/b9a5af38-6ef6-4d2e-bb79-bfb075da824a",
     "https://didtheyghost.me/job/b9b8be84-324f-4e41-b1cd-f8dbdf890452",
@@ -541,8 +542,10 @@
     "https://didtheyghost.me/job/fe03b4a9-ce03-4187-a060-a9d9a2cd1824",
     "https://didtheyghost.me/job/fe8279f1-0b1a-4922-ae36-94a04546cf5f"
   ],
-  "revision": "c22d014374f593b9c4fd763307cf6fc2bce10c00",
+  "revision": "3ffa210e296ed280c5be750d8447f332aecd171e",
   "titles": {
+    "https://didtheyghost.me/job/80b6bf97-e929-4270-b931-4773e6e1c968": "Technology Intern (Backend Engineering) Summer 2027 — Trust Bank Singapore",
+    "https://didtheyghost.me/job/759ebc87-fde1-4f8c-81f5-9c512c01e969": "Technology Intern (Mobile Engineering) Summer 2027 — Trust Bank Singapore",
     "https://didtheyghost.me/job/2170044c-1f42-411c-8e48-0b09e8cbc0c1": "AI Product Development Intern (Mini Apps) — Moonshot Play",
     "https://didtheyghost.me/job/56eee39e-f58b-471a-b7b1-3b3c4265ea2c": "Backend Engineer Intern, Agent Harness (Spring 2027) — Shopee",
     "https://didtheyghost.me/job/4e607f9b-2194-4a7a-8321-5ea00401918f": "Frontend Engineer Intern, Web FE Platform (Spring 2027) — Shopee",
@@ -749,7 +752,6 @@
     "https://didtheyghost.me/job/72fa341a-ff59-432a-b311-085743b91a06": "Binance Accelerator Program - AI Intelligence Efficiency Engineer — Binance",
     "https://didtheyghost.me/job/a1d45e73-1eec-4123-ac0a-bbae812cbf9a": "Binance Accelerator Program - AI Engineer, Dev Tools — Binance",
     "https://didtheyghost.me/job/9687ba9b-8b10-48d1-a968-c954b972cfc5": "AI Engineer Intern (Full time, Jul-Dec 2026) — Crédit Agricole CIB",
-    "https://didtheyghost.me/job/b78cb734-a614-4572-8bef-be6b8f33860a": "Technology Intern — Trust Bank Singapore",
     "https://didtheyghost.me/job/6c2eeb2f-8a10-4f4a-abb3-79096d53e778": "Intern, Software Engineer (Jul - Dec 2026) — QCP Capital",
     "https://didtheyghost.me/job/db241379-07a2-4bcf-a776-5d6c19923ed4": "Software Engineering Intern (2026) — Voltade",
     "https://didtheyghost.me/job/890aac7a-ece2-4b7f-8ad1-bd3a6f42a70c": "Intern - ONT, Data & AI Engineering (Fall 2026, Jul to Dec) — SGX Group",
