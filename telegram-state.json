@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "digest": "baba69d800459199d978e26036867accb74b87da7643723590caa68c3a88f64c",
+  "digest": "8ffdbc2afa94ac391ead4996db45b3f69062d94282ddef915f243439845cdeed",
   "jobs": [
     "https://didtheyghost.me/job/014744f2-5524-4926-a513-9c14a8d90c1d",
     "https://didtheyghost.me/job/01cc0e52-ad73-4254-8d6c-f988fb3c62a4",
@@ -117,6 +117,7 @@
     "https://didtheyghost.me/job/3790b4e0-87e7-4f62-8714-9a267a443d20",
     "https://didtheyghost.me/job/388f52f0-f6f4-454e-adf0-e9cd47678832",
     "https://didtheyghost.me/job/38e1ba15-377e-4e44-a709-8c2c856e4a83",
+    "https://didtheyghost.me/job/39088ba4-05c1-407e-9d43-2e8a7038e040",
     "https://didtheyghost.me/job/3a875713-4a04-414d-a785-b49471e365a1",
     "https://didtheyghost.me/job/3ada2dfd-53b4-421a-a644-5283343c30fa",
     "https://didtheyghost.me/job/3b0b81c0-5c8a-437e-9438-597c4220de53",
@@ -367,6 +368,7 @@
     "https://didtheyghost.me/job/ac737cc3-9f67-4848-b157-6bfe177b876a",
     "https://didtheyghost.me/job/acd51fc1-a2ec-4e5e-8249-026f6be9a609",
     "https://didtheyghost.me/job/ad06bb70-65b4-47dd-88e2-2331cfdb5a1f",
+    "https://didtheyghost.me/job/aee41fe5-d4ee-475d-92c6-3af907bca8c1",
     "https://didtheyghost.me/job/af23414c-f2fa-4139-888c-b738279a635d",
     "https://didtheyghost.me/job/afd71002-1803-40b9-b618-adb3e925dd54",
     "https://didtheyghost.me/job/b0a15e8a-9253-4bfb-8c25-d87b24416837",
@@ -383,6 +385,7 @@
     "https://didtheyghost.me/job/b67848f4-ac96-46dc-acab-0f11c1e52d80",
     "https://didtheyghost.me/job/b69b03c3-3b60-43db-a37f-44958d62ff6f",
     "https://didtheyghost.me/job/b7191cfc-90af-4aaa-a0aa-4bd31b6a0d18",
+    "https://didtheyghost.me/job/b73f4590-7767-4c65-b8e4-48a7b10c41c1",
     "https://didtheyghost.me/job/b7dacd09-df93-4c2d-a139-f8ae9a128c79",
     "https://didtheyghost.me/job/b9a5af38-6ef6-4d2e-bb79-bfb075da824a",
     "https://didtheyghost.me/job/b9b8be84-324f-4e41-b1cd-f8dbdf890452",
@@ -543,8 +546,11 @@
     "https://didtheyghost.me/job/fe03b4a9-ce03-4187-a060-a9d9a2cd1824",
     "https://didtheyghost.me/job/fe8279f1-0b1a-4922-ae36-94a04546cf5f"
   ],
-  "revision": "89f187219793ae8994506b1eec9ad97b0716836e",
+  "revision": "215294576d8ebc3ae493ff317a5cf762ee69eb9d",
   "titles": {
+    "https://didtheyghost.me/job/aee41fe5-d4ee-475d-92c6-3af907bca8c1": "GTM Engineer Intern (Summer 2027) — HUD",
+    "https://didtheyghost.me/job/b73f4590-7767-4c65-b8e4-48a7b10c41c1": "Research Engineer Intern (Summer 2027) — HUD",
+    "https://didtheyghost.me/job/39088ba4-05c1-407e-9d43-2e8a7038e040": "Software Engineering Intern (Summer 2027) — Open Government Products",
     "https://didtheyghost.me/job/e8b58b86-3525-4c3f-b111-2550aa925d8b": "Software Engineering Internship, Remote Vehicle Assistance (RVA) — Motional",
     "https://didtheyghost.me/job/73f57abb-1e85-40ec-89b5-69e6bbe568c2": "Intern, Member of Technical Staff — Garena",
     "https://didtheyghost.me/job/5c4929e5-dc78-45e1-b22f-a7962becabe8": "Engineering intern — INF Tech",
