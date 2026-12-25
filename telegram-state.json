@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "digest": "8ffdbc2afa94ac391ead4996db45b3f69062d94282ddef915f243439845cdeed",
+  "digest": "6a224ed494dcb326971ed6601a5199de7e102aff5dcbed29e8da60f3cc1a7ebc",
   "jobs": [
     "https://didtheyghost.me/job/014744f2-5524-4926-a513-9c14a8d90c1d",
     "https://didtheyghost.me/job/01cc0e52-ad73-4254-8d6c-f988fb3c62a4",
@@ -186,6 +186,7 @@
     "https://didtheyghost.me/job/61a6a4b0-2301-4951-aaca-082fa5fc044a",
     "https://didtheyghost.me/job/61cd1f84-9536-405a-8127-9b997c16fc39",
     "https://didtheyghost.me/job/62e73623-0e40-4d3e-b6d1-1880c7a3cce4",
+    "https://didtheyghost.me/job/63e6cc7b-862a-4289-9c90-cfe28e610186",
     "https://didtheyghost.me/job/644f3bee-68ab-4400-a1b4-999b9f736779",
     "https://didtheyghost.me/job/6458cfe8-13c5-43de-a753-429a9405919d",
     "https://didtheyghost.me/job/648112c4-fd3a-4d3d-9a43-5fb05a6c6f22",
@@ -199,6 +200,7 @@
     "https://didtheyghost.me/job/66405e31-b641-4e14-a68e-c3be232f2c4c",
     "https://didtheyghost.me/job/671b0dc4-95ea-44a4-b02c-5623c363b50d",
     "https://didtheyghost.me/job/67247901-54a4-40f8-90dc-ececaf6c4db3",
+    "https://didtheyghost.me/job/67d79e55-62fa-44ac-bc42-fc38f1419d1c",
     "https://didtheyghost.me/job/67ed9483-fe1d-4100-a989-be591149a814",
     "https://didtheyghost.me/job/6819e8fc-2436-4a0b-9809-04f3db398b44",
     "https://didtheyghost.me/job/681f962a-bae4-47d3-b020-5d104437a9a5",
@@ -546,8 +548,10 @@
     "https://didtheyghost.me/job/fe03b4a9-ce03-4187-a060-a9d9a2cd1824",
     "https://didtheyghost.me/job/fe8279f1-0b1a-4922-ae36-94a04546cf5f"
   ],
-  "revision": "215294576d8ebc3ae493ff317a5cf762ee69eb9d",
+  "revision": "8aa931e2e0c10a0eff691041c14f4ae020a1d430",
   "titles": {
+    "https://didtheyghost.me/job/63e6cc7b-862a-4289-9c90-cfe28e610186": "Payments Data and Automation Intern — Coda",
+    "https://didtheyghost.me/job/67d79e55-62fa-44ac-bc42-fc38f1419d1c": "Quantitative Researcher Intern — Point72",
     "https://didtheyghost.me/job/aee41fe5-d4ee-475d-92c6-3af907bca8c1": "GTM Engineer Intern (Summer 2027) — HUD",
     "https://didtheyghost.me/job/b73f4590-7767-4c65-b8e4-48a7b10c41c1": "Research Engineer Intern (Summer 2027) — HUD",
     "https://didtheyghost.me/job/39088ba4-05c1-407e-9d43-2e8a7038e040": "Software Engineering Intern (Summer 2027) — Open Government Products",
